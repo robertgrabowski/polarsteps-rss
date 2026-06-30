@@ -1,5 +1,5 @@
 {
-  "name": "polarsteps-rss-worker",
+  "name": "polarsteps-rss",
   "version": "1.0.0",
   "type": "module",
   "description": "Cloudflare Worker generating RSS feeds for Polarsteps trips",
